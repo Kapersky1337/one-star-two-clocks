@@ -31,3 +31,15 @@ python3 pair.py
 ```
 
 The [comparison table](comparisons.csv) includes every selected target, number of retained measurements, signed contrasts, and range digest. Counts describe this sample. They do not imply a detection significance.
+
+## Did the camera blink?
+
+[Full-size graphic](twenty-five.png) · [Scalable plot](twenty-five.svg) · [Every plotted value](traces.csv)
+
+The 25 traces show the same 24 hours of Sector 96 aperture photometry, centered at BTJD 3910.69224857 (23 August 2025 at 04:37 TDB to the nearest minute, barycentric time). The center was computed from the two published events assuming seven intervening orbital intervals and 16 further intervals. The choice of intervals is retrospective. The orange row is TIC 279727635. The controls run from largest to smallest positive half-hour excursion, with a gap in the middle for the target. All vertical offsets are for layout. The scale is common to all rows, 5.55 SVG units per part per thousand. Brighter is higher.
+
+Dots and straight segments connect 30-minute bin means. A thin glow follows the same lines. The four-hour comparisons at right use the original two-minute observations and a reference that extends beyond the plotted window. Some individual traces vary strongly. The test is specifically about a common downward shift in the middle four hours. The data cannot identify the cause of any individual dip.
+
+Run `python3 traces.py` in this folder to redownload the prefixes, check all 25 digests and mean drops and export the 1,200 rows. Run `python3 atlas.py` offline to redraw the SVG and verify the central averages against comparisons.csv. The PNG is a 1.5× browser rendering of the SVG. No sky image or synthetic exposure is used.
+
+Graphic by Zeel Patel. Photometry from NASA TESS, SPOC via MAST. Original candidate by Hawthorn et al. (2024). See the [archive credits and references](../references.md).
