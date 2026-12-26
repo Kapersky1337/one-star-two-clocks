@@ -1,0 +1,105 @@
+{
+  "dv": {
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206190142-s0001-s0096-0000000279727635-01071_dvt.fits"
+  },
+  "eb": {
+    "url": "https://tessebs.villanova.edu/279727635"
+  },
+  "exofop": {
+    "url": "https://exofop.ipac.caltech.edu/tess/target.php?id=279727635&json"
+  },
+  "gaia": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=select+top+100+source_id%2Cra%2Cdec%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cbp_rp%2Cparallax%2Cruwe%2Cradial_velocity%2Cradial_velocity_error%2Crv_amplitude_robust%2Cnon_single_star%2Cphot_variable_flag+from+gaiadr3.gaia_source+where+1%3Dcontains%28point%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C50.59176%2C-64.4444%2C0.025%29%29+and+phot_g_mean_mag%3C20+order+by+phot_g_mean_mag"
+  },
+  "ps": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Ctic_id%2Cpl_orbper%2Cdisc_year+from+ps+where+default_flag%3D1+and+%28tic_id%3D%27TIC+279727635%27+or+%28ra+between+50.57+and+50.61+and+dec+between+-64.46+and+-64.42%29+or+%28pl_orbper+between+111.60+and+111.66%29+or+%28pl_orbper+between+203.80+and+203.83%29%29&format=csv"
+  },
+  "qlp1": {
+    "bytes": 80640,
+    "sha256": "38e9e4f5872cf179c6c80a3a348d90060ac83854bc16b9b4c6f4993121e58fd0",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0001/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0001-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp2": {
+    "bytes": 80640,
+    "sha256": "f68fea3a7e282b3e66c78091f44ebba91334961079e2988fb1bdeafcd64889d5",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0002/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0002-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp28": {
+    "bytes": 204480,
+    "sha256": "764e89746c8f531613a5278701fd7eccedfd65be0f1e55f6db60874c56321c96",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0028/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0028-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp29": {
+    "bytes": 213120,
+    "sha256": "713406a8fb39e300e5c48166acb8da21a9bddfc1bc3466b00aca6e65b52c62fb",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0029/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0029-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp3": {
+    "bytes": 83520,
+    "sha256": "52f2f582423f008c74e4289d9671eb779aab16fae1f8556f4420b3e74f1052a0",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0003/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0003-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp30": {
+    "bytes": 221760,
+    "sha256": "a2cea6f068e8cb91eb92149e530ff2fb01e71dcc49a9daef1a4900323d7afc84",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0030/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0030-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp61": {
+    "bytes": 653760,
+    "sha256": "a962b5456e948733fd32dba814e23dc778b9c2f1efaf8ca4e29767809032d63e",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0061/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0061-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp64": {
+    "bytes": 691200,
+    "sha256": "8695bdaa40b1786ddb2c9e68a6f186529a435021e7c683564a44d2c1a0c82f3e",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0064/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0064-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp68": {
+    "bytes": 708480,
+    "sha256": "983a27072902767b6419a19927e43020a960d8c7b9844fb288548ed3ada86752",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0068/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0068-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp69": {
+    "bytes": 662400,
+    "sha256": "a90e17085435ac0a9752cb872e248743a9349549e22e7254ffb61f5bec727849",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0069/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0069-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp88": {
+    "bytes": 714240,
+    "sha256": "10ccc9d819702a101dfd758f50ac6aeb1ad8afef7b379da01dde4b813e6204e2",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0088/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0088-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp95": {
+    "bytes": 648000,
+    "sha256": "355c1ff44885580e1fbabbbb992166b54b0e4c8142c7a7b7f387cd986356bd43",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0095/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0095-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp96": {
+    "bytes": 659520,
+    "sha256": "6c5c9676e1e0b5b1173700601bc301569cf7d3416d77e434380bd28d85440da3",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0096/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0096-0000000279727635_tess_v01_llc.fits"
+  },
+  "qlp97": {
+    "bytes": 1388160,
+    "sha256": "1e84c1e2c28192da18a718c365ea2e011457e2b72b61301e5b3bac7c283ba352",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/qlp/s0097/0000/0002/7972/7635/hlsp_qlp_tess_ffi_s0097-0000000279727635_tess_v01_llc.fits"
+  },
+  "spoc28": {
+    "bytes": 394560,
+    "sha256": "dedcfd507d4d83f1bfc9493c91d0b0902b60fd7b7fe41ac4573dbdfde6cca356",
+    "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:HLSP/tess-spoc/s0028/target/0000/0002/7972/7635/hlsp_tess-spoc_tess_phot_0000000279727635-s0028_tess_v1_lc.fits"
+  },
+  "spoc88": {
+    "bytes": 2030400,
+    "sha256": "89eef46390de0b6eec881d56f57fca7964ecfb7fa9c349a1e03d37b9504054d8",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0088/0000/0002/7972/7635/tess2025014115807-s0088-0000000279727635-0285-s_lc.fits"
+  },
+  "spoc96": {
+    "bytes": 1877760,
+    "sha256": "d0b0707db64d2eb8f61b42e4dcdaf564f07e1c765feda2fe498cc1824ef25fca",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0096/0000/0002/7972/7635/tess2025232030459-s0096-0000000279727635-0293-s_lc.fits"
+  },
+  "toi": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+tid%2Ctoi%2Cpl_orbper%2Ctfopwg_disp+from+toi+where+tid%3D279727635+or+%28ra+between+50.57+and+50.61+and+dec+between+-64.46+and+-64.42%29+or+%28pl_orbper+between+111.60+and+111.66%29+or+%28pl_orbper+between+203.80+and+203.83%29&format=csv"
+  }
+}

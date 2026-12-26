@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite Hawthorn et al. (2024) for the original candidate, and this analysis for the follow-up."
+title: "One star, two clocks. A third event and competing periods for TIC 279727635"
+authors:
+  - family-names: Patel
+    given-names: Zeel
+type: software
+date-released: 2026-12-26
+repository-code: "https://github.com/Kapersky1337/one-star-two-clocks"
